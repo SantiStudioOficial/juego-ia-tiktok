@@ -1,0 +1,79 @@
+# =====================================================================
+#  JUEGO CON IA PARA TIKTOK LIVE - CONFIGURACIÓN
+#  No necesitas cambiar nada para empezar. Esto es para personalizar más.
+#  Escribe después del signo = sin comillas. Las líneas con # son notas.
+#  Cada vez que cambies algo, cierra la ventana negra y vuelve a abrir iniciar.
+# =====================================================================
+
+# preguntar = cada vez que abras iniciar, eliges el juego con 1, 2 o 3
+# Si siempre usas el mismo, escríbelo aquí y se abre directo:
+# peticion = la gente pide algo y el personaje le da un regalo chistoso
+# juez     = la gente confiesa algo y sale culpable o inocente
+# adivino  = la gente pregunta por su futuro y le sale una carta
+JUEGO = preguntar
+
+# preguntar = eliges cada vez que abras iniciar
+# prueba = escribes mensajes de mentira en la ventana negra      live = lee tu live real desde TikFinity
+MODO = preguntar
+
+# ---- Inteligencia artificial ----
+# Lo más fácil es pegarlas en http://localhost:8765/claves.html con el programa abierto.
+# Tus claves son como contraseñas: no las muestres ni las compartas.
+GEMINI_KEY =
+GEMINI_MODELOS = gemini-3.1-flash-lite, gemini-3.5-flash-lite, gemma-4-31b-it
+GROQ_KEY =
+GROQ_MODELO = openai/gpt-oss-120b
+LOCAL_URL =
+LOCAL_MODELO =
+
+# ---- Voz ----
+# personaje = la que eligió la IA al crearlo. También puedes escribir otra:
+# hombre joven, hombre adulto, hombre mayor, mujer joven, mujer joven 2, mujer madura
+VOZ = personaje
+VELOCIDAD = +0%
+TONO = +0%
+
+# ---- Letras que pasan por la cinta ----
+# Escribe lo que quieras y separa los mensajes con |   Cada uno sale con otro color.
+# {objeto} = lo que se rompe    {invita} = cómo se juega    {faltan} y {meta} = me gusta
+MENSAJES_CINTA = Toca la pantalla muchas veces para romper {objeto} | {invita} | Faltan {faltan} me gusta para romper {objeto} | Sígueme para no perderte el próximo live | A los {meta} me gusta hay fiesta para todos | Comparte el live con quien siempre te hace reír
+# Mensajes que mencionan una rosa. Se reparten entre los demás. Déjalo vacío si no los quieres: los beneficios
+# por regalo siguen funcionando.
+# OJO: en una de nuestras pruebas, con otro formato, TikTok suspendió los regalos 10 minutos por "solicitar regalos
+# de forma mecánica, automática o no interactiva". Tú decides qué poner aquí.
+MENSAJES_ROSA = Con una rosa pasas adelante, pero formarse es gratis | Una rosa pone tu foto en marco dorado
+# Texto pequeño en el mostrador. Vacío = no sale. TikTok pide avisar cuando algo está hecho con IA.
+AVISO_IA = Personaje y voz hechos con IA
+
+# ---- El juego ----
+# Desde cuántas monedas un regalo rompe el objeto. Los regalos más pequeños adelantan en la fila.
+REGALO_GRANDE_DESDE = 100
+# Cuántas personas caben en la fila gratis. Quien manda un regalo siempre entra y pasa antes,
+# pero después de cada dos regalos pasa alguien que entró gratis.
+MAXIMO_EN_FILA = 25
+# Segundos que alguien espera para volver a formarse gratis
+ESPERA_PARA_REPETIR = 60
+# Cada cuántos me gusta se rompe el objeto para todos. 0 = nunca
+ME_GUSTA_PARA_ROMPER = 2000
+# Si llega mucha gente, la meta crece sola para que se rompa más o menos cada estos minutos
+MINUTOS_ENTRE_FIESTAS = 10
+# Cada cuántos me gusta cae una lluvia pequeña de confeti. 0 = nunca
+ME_GUSTA_PARA_CONFETI = 500
+# Segundos sin nadie en la fila para que el personaje diga algo por su cuenta. 0 = nunca
+SEGUNDOS_HABLAR_SOLO = 60
+
+# ---- Groserías y bromas para trabar al personaje ----
+# si = reciben una respuesta con humor. Lo que escribieron nunca aparece en pantalla.      no = se ignoran
+RESPONDER_GROSERIAS = si
+# Descanso entre una y otra, para que no se vuelva competencia
+SEGUNDOS_ENTRE_GROSERIAS = 60
+
+# ---- Filtros ----
+PALABRAS_PROHIBIDAS = pendej, puta, puto, verga, ching, mierda, culo, pinche, cabron, idiota, estúpid, sexo, droga
+PALABRAS_PROHIBIDAS_EN_NOMBRES = muerte, mata, matar, kill, asesin, nazi, hitler, viola, suicid, fuck, shit, bitch, porn, nopor, sexy, onlyfans
+PALABRAS_PERMITIDAS_EN_NOMBRES = vergara, cabrera, diputad, computa, matamoros, disputa, reputa
+NOMBRE_GENERICO = amigo
+
+# ---- Música ----
+# Pon musica.mp3 en la carpeta musica. Usa solo música libre de derechos. Volumen de 0 a 100.
+MUSICA_VOLUMEN = 15
