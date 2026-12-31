@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/SantiStudioOficial/juego-ia-tiktok/releases/latest/download/juego-ia.zip"><img src="https://img.shields.io/badge/Descargar-juego--ia.zip-4E9F6A?style=for-the-badge&logo=github&logoColor=F3F4F0&labelColor=132019" alt="Descargar juego-ia.zip"></a>
-  <a href="https://www.youtube.com/@SantiStudioOficial"><img src="https://img.shields.io/badge/Ver_el_tutorial-YouTube-2E5A43?style=for-the-badge&logo=youtube&logoColor=F3F4F0&labelColor=132019" alt="Ver el tutorial en YouTube"></a>
+  <a href="https://youtu.be/T7Gd-9s1Z-w"><img src="https://img.shields.io/badge/Ver_el_tutorial-YouTube-2E5A43?style=for-the-badge&logo=youtube&logoColor=F3F4F0&labelColor=132019" alt="Ver el tutorial en YouTube"></a>
   <img src="https://img.shields.io/badge/Windows-2E5A43?style=for-the-badge&logo=windows&logoColor=F3F4F0&labelColor=132019" alt="Windows">
   <img src="https://img.shields.io/badge/Python-3.10_a_3.14-2E5A43?style=for-the-badge&logo=python&logoColor=F3F4F0&labelColor=132019" alt="Python de 3.10 a 3.14">
   <img src="https://img.shields.io/badge/Herramientas-Gratuitas-2E5A43?style=for-the-badge&labelColor=132019" alt="Herramientas gratuitas">
